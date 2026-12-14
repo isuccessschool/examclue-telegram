@@ -1586,5 +1586,9 @@
   "caq-2026-12-14-1155": {
     "status": "error",
     "error": "Telegram error 429 on sendPoll: {\"ok\":false,\"error_code\":429,\"description\":\"Too Many Requests: retry after 8\",\"parameters\":{\"retry_after\":8}}"
+  },
+  "notes-2026-12-14-1300": {
+    "status": "posted",
+    "posted_at": "2026-12-14 13:04"
   }
 }
